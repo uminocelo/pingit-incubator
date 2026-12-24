@@ -1,0 +1,3 @@
+[submodule "pinmon-core"]
+	path = pinmon-core
+	url = https://github.com/uminocelo/pinmon-core.git

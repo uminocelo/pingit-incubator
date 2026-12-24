@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Pingit Incubator</title>
+    <meta
+      name="description"
+      content="Type a GitHub username and meet the pinmon inside its egg."
+    />
+    <link rel="stylesheet" href="/style.css" />
+    <script src="/app.js" defer></script>
+  </head>
+  <body>
+    <main>
+      <h1><small>Pingit</small> Incubator</h1>
+      <button id="nest" type="button" disabled>
+        <img id="art" src="/egg.svg" alt="An egg" />
+      </button>
+      <p id="status" role="status">
+        Every GitHub account has a pinmon waiting in an egg.
+      </p>
+      <form id="find">
+        <label for="name">GitHub username</label>
+        <div>
+          <input
+            id="name"
+            name="name"
+            required
+            maxlength="39"
+            placeholder="octocat"
+            autocomplete="off"
+            autocapitalize="none"
+            spellcheck="false"
+          />
+          <button>Find the egg</button>
+        </div>
+      </form>
+      <section id="actions" aria-label="Your pinmon" hidden>
+        <img id="card" alt="" width="540" height="188" />
+        <div>
+          <button id="copy" type="button">Copy README card</button>
+          <button id="download" type="button">Download egg</button>
+          <a id="open">Open Pingit</a>
+        </div>
+        <p>
+          The card shows the youngest form. Your pinmon hatches for real, grows
+          and plays in Pingit, where you sign in with GitHub.
+        </p>
+      </section>
+    </main>
+    <footer>
+      <details>
+        <summary>Privacy, and how to hide a card</summary>
+        <p>
+          The Incubator reads only public data: the account's ID, name, creation
+          date and the languages of its public repositories. It keeps the ID,
+          name, creation date and first element. To stop abuse, it counts
+          requests for ten minutes under a scrambled form of your network
+          address, never the address itself.
+        </p>
+        <form id="privacy">
+          <label for="mine">Your GitHub username</label>
+          <input
+            id="mine"
+            required
+            maxlength="39"
+            autocomplete="off"
+            autocapitalize="none"
+            spellcheck="false"
+          />
+          <label for="action">What to do</label>
+          <select id="action">
+            <option value="hide">Hide my pinmon</option>
+            <option value="show">Show it again</option>
+          </select>
+          <button>Get my code</button>
+        </form>
+        <div id="proof" hidden>
+          <p>
+            Add <code id="code"></code> anywhere in your GitHub bio, to prove
+            that the account is yours. Then press the button. You can remove it
+            afterwards.
+          </p>
+          <button id="check" type="button">I added it</button>
+        </div>
+        <p id="answer" role="status"></p>
+      </details>
+    </footer>
+  </body>
+</html>

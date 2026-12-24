@@ -1,0 +1,3118 @@
+{
+ "1c enterprise": {
+  "name": "1c enterprise",
+  "paradigms": []
+ },
+ "4d": {
+  "name": "4d",
+  "paradigms": []
+ },
+ "abap": {
+  "name": "ABAP",
+  "paradigms": [
+   "structured programming",
+   "imperative programming",
+   "object-oriented programming"
+  ]
+ },
+ "abap cds": {
+  "name": "abap cds",
+  "paradigms": []
+ },
+ "ags script": {
+  "name": "ags script",
+  "paradigms": []
+ },
+ "aidl": {
+  "name": "aidl",
+  "paradigms": []
+ },
+ "al": {
+  "name": "AL",
+  "paradigms": [
+   "imperative programming"
+  ]
+ },
+ "algol": {
+  "name": "ALGOL",
+  "paradigms": [
+   "structured programming",
+   "imperative programming",
+   "procedural programming"
+  ]
+ },
+ "ampl": {
+  "name": "AMPL",
+  "paradigms": [
+   "imperative programming",
+   "declarative programming"
+  ]
+ },
+ "antlr": {
+  "name": "antlr",
+  "paradigms": []
+ },
+ "apl": {
+  "name": "APL",
+  "paradigms": [
+   "functional programming",
+   "structured programming",
+   "modular programming",
+   "array programming"
+  ]
+ },
+ "arm assembly": {
+  "name": "arm assembly",
+  "paradigms": []
+ },
+ "asl": {
+  "name": "asl",
+  "paradigms": []
+ },
+ "asp.net": {
+  "name": "Active Server Pages",
+  "paradigms": []
+ },
+ "ats": {
+  "name": "ATS",
+  "paradigms": [
+   "functional programming",
+   "declarative programming"
+  ]
+ },
+ "actionscript": {
+  "name": "ActionScript",
+  "paradigms": [
+   "functional programming",
+   "prototype-based programming",
+   "imperative programming",
+   "object-oriented programming"
+  ]
+ },
+ "ada": {
+  "name": "Ada",
+  "paradigms": [
+   "structured programming",
+   "multi-paradigm programming",
+   "imperative programming",
+   "object-oriented programming"
+  ]
+ },
+ "agda": {
+  "name": "Agda",
+  "paradigms": [
+   "purely functional programming"
+  ]
+ },
+ "aiken": {
+  "name": "aiken",
+  "paradigms": []
+ },
+ "aleo": {
+  "name": "aleo",
+  "paradigms": []
+ },
+ "alloy": {
+  "name": "alloy",
+  "paradigms": []
+ },
+ "alpine abuild": {
+  "name": "alpine abuild",
+  "paradigms": []
+ },
+ "angelscript": {
+  "name": "angelscript",
+  "paradigms": []
+ },
+ "answer set programming": {
+  "name": "answer set programming",
+  "paradigms": []
+ },
+ "apex": {
+  "name": "Apex",
+  "paradigms": [
+   "object-oriented programming"
+  ]
+ },
+ "apollo guidance computer": {
+  "name": "apollo guidance computer",
+  "paradigms": []
+ },
+ "applescript": {
+  "name": "AppleScript",
+  "paradigms": [
+   "natural-language programming"
+  ]
+ },
+ "arc": {
+  "name": "Arc",
+  "paradigms": [
+   "functional programming",
+   "procedural programming",
+   "metaprogramming"
+  ]
+ },
+ "arkts": {
+  "name": "ArkTS",
+  "paradigms": []
+ },
+ "aspectj": {
+  "name": "AspectJ",
+  "paradigms": [
+   "aspect-oriented programming"
+  ]
+ },
+ "assembly": {
+  "name": "assembly language",
+  "paradigms": [
+   "non-structured programming"
+  ]
+ },
+ "asymptote": {
+  "name": "Asymptote",
+  "paradigms": [
+   "imperative programming"
+  ]
+ },
+ "augeas": {
+  "name": "augeas",
+  "paradigms": []
+ },
+ "autohotkey": {
+  "name": "AutoHotkey",
+  "paradigms": []
+ },
+ "autoit": {
+  "name": "AutoIt",
+  "paradigms": [
+   "object-oriented programming",
+   "functional programming",
+   "imperative programming",
+   "procedural programming",
+   "reflective programming"
+  ]
+ },
+ "avisynth": {
+  "name": "avisynth",
+  "paradigms": []
+ },
+ "awk": {
+  "name": "AWK",
+  "paradigms": [
+   "procedural programming",
+   "data-driven programming"
+  ]
+ },
+ "b": {
+  "name": "B",
+  "paradigms": [
+   "procedural programming"
+  ]
+ },
+ "b (formal method)": {
+  "name": "b (formal method)",
+  "paradigms": []
+ },
+ "b4x": {
+  "name": "B4X",
+  "paradigms": []
+ },
+ "baml": {
+  "name": "baml",
+  "paradigms": []
+ },
+ "basic": {
+  "name": "BASIC",
+  "paradigms": [
+   "non-structured programming",
+   "imperative programming",
+   "procedural programming",
+   "object-oriented programming"
+  ]
+ },
+ "bbc basic": {
+  "name": "BBC BASIC",
+  "paradigms": []
+ },
+ "bqn": {
+  "name": "BQN",
+  "paradigms": [
+   "array programming"
+  ]
+ },
+ "ballerina": {
+  "name": "Ballerina",
+  "paradigms": [
+   "concurrent computing"
+  ]
+ },
+ "batchfile": {
+  "name": "batchfile",
+  "paradigms": []
+ },
+ "beef": {
+  "name": "Beef",
+  "paradigms": [
+   "object-oriented programming"
+  ]
+ },
+ "befunge": {
+  "name": "Befunge",
+  "paradigms": [
+   "esoteric programming"
+  ]
+ },
+ "bend": {
+  "name": "bend",
+  "paradigms": []
+ },
+ "berry": {
+  "name": "berry",
+  "paradigms": []
+ },
+ "bibtex style": {
+  "name": "bibtex style",
+  "paradigms": []
+ },
+ "bicep": {
+  "name": "bicep",
+  "paradigms": []
+ },
+ "bison": {
+  "name": "bison",
+  "paradigms": []
+ },
+ "bitbake": {
+  "name": "bitbake",
+  "paradigms": []
+ },
+ "blitzbasic": {
+  "name": "Blitz BASIC",
+  "paradigms": [
+   "imperative programming",
+   "object-oriented programming"
+  ]
+ },
+ "blitzmax": {
+  "name": "BlitzMax",
+  "paradigms": []
+ },
+ "bluespec": {
+  "name": "bluespec",
+  "paradigms": []
+ },
+ "bluespec bh": {
+  "name": "bluespec bh",
+  "paradigms": []
+ },
+ "boo": {
+  "name": "Boo",
+  "paradigms": [
+   "object-oriented programming"
+  ]
+ },
+ "boogie": {
+  "name": "boogie",
+  "paradigms": []
+ },
+ "brainfuck": {
+  "name": "Brainfuck",
+  "paradigms": [
+   "imperative programming",
+   "esoteric programming"
+  ]
+ },
+ "brighterscript": {
+  "name": "brighterscript",
+  "paradigms": []
+ },
+ "brightscript": {
+  "name": "brightscript",
+  "paradigms": []
+ },
+ "c": {
+  "name": "C",
+  "paradigms": [
+   "structured programming",
+   "multi-paradigm programming",
+   "imperative programming",
+   "procedural programming"
+  ]
+ },
+ "c#": {
+  "name": "C#",
+  "paradigms": [
+   "object-oriented programming",
+   "functional programming",
+   "strict programming",
+   "structured programming",
+   "imperative programming",
+   "generic programming",
+   "event-driven programming",
+   "reflective programming",
+   "multi-paradigm programming",
+   "class-based programming"
+  ]
+ },
+ "c++": {
+  "name": "C++",
+  "paradigms": [
+   "object-oriented programming",
+   "functional programming",
+   "generic programming",
+   "procedural programming",
+   "multi-paradigm programming"
+  ]
+ },
+ "c2hs haskell": {
+  "name": "c2hs haskell",
+  "paradigms": []
+ },
+ "c3": {
+  "name": "C3",
+  "paradigms": []
+ },
+ "cap cds": {
+  "name": "cap cds",
+  "paradigms": []
+ },
+ "clips": {
+  "name": "CLIPS",
+  "paradigms": [
+   "object-oriented programming"
+  ]
+ },
+ "clle": {
+  "name": "Control Language",
+  "paradigms": [
+   "imperative programming"
+  ]
+ },
+ "cmake": {
+  "name": "cmake",
+  "paradigms": []
+ },
+ "cobol": {
+  "name": "COBOL",
+  "paradigms": [
+   "imperative programming",
+   "procedural programming",
+   "object-oriented programming"
+  ]
+ },
+ "cql": {
+  "name": "Cypher Query Language",
+  "paradigms": []
+ },
+ "cue": {
+  "name": "cue",
+  "paradigms": []
+ },
+ "cweb": {
+  "name": "CWEB",
+  "paradigms": [
+   "literate programming"
+  ]
+ },
+ "cadence": {
+  "name": "cadence",
+  "paradigms": []
+ },
+ "cairo": {
+  "name": "cairo",
+  "paradigms": []
+ },
+ "cairo zero": {
+  "name": "cairo zero",
+  "paradigms": []
+ },
+ "cameligo": {
+  "name": "cameligo",
+  "paradigms": []
+ },
+ "cangjie": {
+  "name": "Cangjie",
+  "paradigms": []
+ },
+ "cap'n proto": {
+  "name": "cap'n proto",
+  "paradigms": []
+ },
+ "carbon": {
+  "name": "Carbon",
+  "paradigms": []
+ },
+ "cartocss": {
+  "name": "cartocss",
+  "paradigms": []
+ },
+ "cedar": {
+  "name": "cedar",
+  "paradigms": []
+ },
+ "ceylon": {
+  "name": "Ceylon",
+  "paradigms": [
+   "functional programming",
+   "multi-paradigm programming",
+   "imperative programming",
+   "object-oriented programming"
+  ]
+ },
+ "chapel": {
+  "name": "Chapel",
+  "paradigms": [
+   "parallel computing",
+   "array programming",
+   "object-oriented programming"
+  ]
+ },
+ "charity": {
+  "name": "Charity",
+  "paradigms": [
+   "purely functional programming"
+  ]
+ },
+ "chuck": {
+  "name": "ChucK",
+  "paradigms": [
+   "multi-paradigm programming",
+   "concurrent computing",
+   "object-oriented programming"
+  ]
+ },
+ "circom": {
+  "name": "circom",
+  "paradigms": []
+ },
+ "cirru": {
+  "name": "cirru",
+  "paradigms": []
+ },
+ "clarion": {
+  "name": "Clarion",
+  "paradigms": [
+   "structured programming",
+   "imperative programming",
+   "object-oriented programming"
+  ]
+ },
+ "clarity": {
+  "name": "clarity",
+  "paradigms": []
+ },
+ "classic asp": {
+  "name": "Active Server Pages",
+  "paradigms": []
+ },
+ "clean": {
+  "name": "Clean",
+  "paradigms": [
+   "functional programming",
+   "purely functional programming"
+  ]
+ },
+ "click": {
+  "name": "click",
+  "paradigms": []
+ },
+ "clojure": {
+  "name": "Clojure",
+  "paradigms": [
+   "functional programming",
+   "agent-oriented programming",
+   "logic programming",
+   "concurrent computing"
+  ]
+ },
+ "clue": {
+  "name": "clue",
+  "paradigms": []
+ },
+ "codeql": {
+  "name": "codeql",
+  "paradigms": []
+ },
+ "coffeescript": {
+  "name": "CoffeeScript",
+  "paradigms": [
+   "functional programming",
+   "aspect-oriented programming",
+   "prototype-based programming",
+   "imperative programming",
+   "multi-paradigm programming"
+  ]
+ },
+ "coldfusion": {
+  "name": "coldfusion",
+  "paradigms": []
+ },
+ "coldfusion cfc": {
+  "name": "coldfusion cfc",
+  "paradigms": []
+ },
+ "common lisp": {
+  "name": "Common Lisp",
+  "paradigms": [
+   "object-oriented programming",
+   "functional programming",
+   "metaprogramming",
+   "generic programming",
+   "procedural programming",
+   "reflective programming",
+   "multi-paradigm programming"
+  ]
+ },
+ "common workflow language": {
+  "name": "Common Workflow Language",
+  "paradigms": []
+ },
+ "compact": {
+  "name": "compact",
+  "paradigms": []
+ },
+ "component pascal": {
+  "name": "Component Pascal",
+  "paradigms": [
+   "structured programming",
+   "modular programming",
+   "imperative programming",
+   "object-oriented programming"
+  ]
+ },
+ "cool": {
+  "name": "Cool",
+  "paradigms": [
+   "object-oriented programming"
+  ]
+ },
+ "crystal": {
+  "name": "Crystal",
+  "paradigms": [
+   "multi-paradigm programming",
+   "concurrent computing",
+   "object-oriented programming"
+  ]
+ },
+ "csound": {
+  "name": "Csound",
+  "paradigms": []
+ },
+ "csound document": {
+  "name": "csound document",
+  "paradigms": []
+ },
+ "csound score": {
+  "name": "csound score",
+  "paradigms": []
+ },
+ "cuda": {
+  "name": "cuda",
+  "paradigms": []
+ },
+ "curry": {
+  "name": "Curry",
+  "paradigms": [
+   "functional programming",
+   "constraint programming",
+   "logic programming"
+  ]
+ },
+ "cycript": {
+  "name": "cycript",
+  "paradigms": []
+ },
+ "cypher": {
+  "name": "Cypher Query Language",
+  "paradigms": []
+ },
+ "cython": {
+  "name": "cython",
+  "paradigms": []
+ },
+ "d": {
+  "name": "D",
+  "paradigms": [
+   "functional programming",
+   "imperative programming",
+   "object-oriented programming"
+  ]
+ },
+ "dax": {
+  "name": "dax",
+  "paradigms": []
+ },
+ "digital command language": {
+  "name": "DIGITAL Command Language",
+  "paradigms": [
+   "imperative programming"
+  ]
+ },
+ "dm": {
+  "name": "DM",
+  "paradigms": []
+ },
+ "dtrace": {
+  "name": "dtrace",
+  "paradigms": []
+ },
+ "dafny": {
+  "name": "Dafny",
+  "paradigms": [
+   "functional programming",
+   "imperative programming",
+   "design by contract"
+  ]
+ },
+ "dart": {
+  "name": "Dart",
+  "paradigms": [
+   "object-oriented programming",
+   "functional programming",
+   "imperative programming",
+   "reflective programming",
+   "multi-paradigm programming"
+  ]
+ },
+ "daslang": {
+  "name": "daslang",
+  "paradigms": []
+ },
+ "dataflex": {
+  "name": "DataFlex",
+  "paradigms": [
+   "structured programming",
+   "imperative programming",
+   "object-oriented programming"
+  ]
+ },
+ "dataweave": {
+  "name": "dataweave",
+  "paradigms": []
+ },
+ "denizenscript": {
+  "name": "denizenscript",
+  "paradigms": []
+ },
+ "device modeling language": {
+  "name": "device modeling language",
+  "paradigms": []
+ },
+ "dhall": {
+  "name": "Dhall",
+  "paradigms": []
+ },
+ "dockerfile": {
+  "name": "dockerfile",
+  "paradigms": []
+ },
+ "dogescript": {
+  "name": "dogescript",
+  "paradigms": []
+ },
+ "dune": {
+  "name": "dune",
+  "paradigms": []
+ },
+ "dylan": {
+  "name": "Dylan",
+  "paradigms": [
+   "functional programming",
+   "multi-paradigm programming",
+   "object-oriented programming"
+  ]
+ },
+ "e": {
+  "name": "E",
+  "paradigms": [
+   "object-oriented programming"
+  ]
+ },
+ "ecl": {
+  "name": "ECL",
+  "paradigms": [
+   "declarative programming"
+  ]
+ },
+ "eclipse": {
+  "name": "ECLiPSe",
+  "paradigms": [
+   "constraint programming"
+  ]
+ },
+ "eq": {
+  "name": "eq",
+  "paradigms": []
+ },
+ "earthly": {
+  "name": "earthly",
+  "paradigms": []
+ },
+ "easycrypt": {
+  "name": "easycrypt",
+  "paradigms": []
+ },
+ "edgeql": {
+  "name": "edgeql",
+  "paradigms": []
+ },
+ "eiffel": {
+  "name": "Eiffel",
+  "paradigms": [
+   "object-oriented programming",
+   "generic programming",
+   "concurrent computing",
+   "multi-paradigm programming",
+   "class-based programming"
+  ]
+ },
+ "elixir": {
+  "name": "Elixir",
+  "paradigms": [
+   "functional programming",
+   "process-oriented programming",
+   "concurrent computing"
+  ]
+ },
+ "elm": {
+  "name": "Elm",
+  "paradigms": [
+   "functional programming",
+   "functional reactive programming",
+   "purely functional programming",
+   "reactive programming"
+  ]
+ },
+ "elvish": {
+  "name": "Elvish",
+  "paradigms": []
+ },
+ "elvish transcript": {
+  "name": "elvish transcript",
+  "paradigms": []
+ },
+ "emacs lisp": {
+  "name": "Emacs Lisp",
+  "paradigms": [
+   "functional programming",
+   "reflective programming",
+   "metaprogramming"
+  ]
+ },
+ "emberscript": {
+  "name": "emberscript",
+  "paradigms": []
+ },
+ "erlang": {
+  "name": "Erlang",
+  "paradigms": [
+   "functional programming",
+   "multi-paradigm programming",
+   "declarative programming",
+   "concurrent computing"
+  ]
+ },
+ "euphoria": {
+  "name": "Euphoria",
+  "paradigms": [
+   "imperative programming",
+   "procedural programming"
+  ]
+ },
+ "f#": {
+  "name": "F#",
+  "paradigms": [
+   "object-oriented programming",
+   "functional programming",
+   "metaprogramming",
+   "imperative programming",
+   "concurrent computing",
+   "reflective programming"
+  ]
+ },
+ "f*": {
+  "name": "F*",
+  "paradigms": [
+   "functional programming",
+   "imperative programming"
+  ]
+ },
+ "firrtl": {
+  "name": "firrtl",
+  "paradigms": []
+ },
+ "flux": {
+  "name": "flux",
+  "paradigms": []
+ },
+ "fpp": {
+  "name": "fpp",
+  "paradigms": []
+ },
+ "factor": {
+  "name": "Factor",
+  "paradigms": [
+   "functional programming",
+   "stack-oriented programming",
+   "multi-paradigm programming",
+   "concatenative programming"
+  ]
+ },
+ "fancy": {
+  "name": "fancy",
+  "paradigms": []
+ },
+ "fantom": {
+  "name": "Fantom",
+  "paradigms": [
+   "multi-paradigm programming",
+   "object-oriented programming"
+  ]
+ },
+ "faust": {
+  "name": "FAUST",
+  "paradigms": [
+   "purely functional programming"
+  ]
+ },
+ "fennel": {
+  "name": "Fennel",
+  "paradigms": []
+ },
+ "filebench wml": {
+  "name": "filebench wml",
+  "paradigms": []
+ },
+ "filterscript": {
+  "name": "filterscript",
+  "paradigms": []
+ },
+ "flix": {
+  "name": "Flix",
+  "paradigms": [
+   "functional programming",
+   "imperative programming",
+   "logic programming"
+  ]
+ },
+ "fluent": {
+  "name": "fluent",
+  "paradigms": []
+ },
+ "forth": {
+  "name": "Forth",
+  "paradigms": [
+   "reflective programming",
+   "stack-oriented programming",
+   "procedural programming",
+   "concatenative programming"
+  ]
+ },
+ "fortran": {
+  "name": "Fortran",
+  "paradigms": [
+   "object-oriented programming",
+   "structured programming",
+   "generic programming",
+   "imperative programming",
+   "procedural programming",
+   "array programming"
+  ]
+ },
+ "fortran free form": {
+  "name": "fortran free form",
+  "paradigms": []
+ },
+ "freebasic": {
+  "name": "FreeBASIC",
+  "paradigms": [
+   "procedural programming",
+   "object-oriented programming"
+  ]
+ },
+ "freemarker": {
+  "name": "freemarker",
+  "paradigms": []
+ },
+ "frege": {
+  "name": "Frege",
+  "paradigms": [
+   "functional programming",
+   "purely functional programming"
+  ]
+ },
+ "futhark": {
+  "name": "Futhark",
+  "paradigms": [
+   "array programming",
+   "purely functional programming"
+  ]
+ },
+ "g-code": {
+  "name": "G-code",
+  "paradigms": [
+   "imperative programming",
+   "procedural programming"
+  ]
+ },
+ "gaml": {
+  "name": "gaml",
+  "paradigms": []
+ },
+ "gams": {
+  "name": "General Algebraic Modeling System",
+  "paradigms": []
+ },
+ "gap": {
+  "name": "GAP",
+  "paradigms": []
+ },
+ "gcc machine description": {
+  "name": "gcc machine description",
+  "paradigms": []
+ },
+ "gdb": {
+  "name": "gdb",
+  "paradigms": []
+ },
+ "gdscript": {
+  "name": "GDScript",
+  "paradigms": [
+   "object-oriented programming"
+  ]
+ },
+ "gdshader": {
+  "name": "gdshader",
+  "paradigms": []
+ },
+ "glsl": {
+  "name": "OpenGL Shading Language",
+  "paradigms": []
+ },
+ "gsc": {
+  "name": "gsc",
+  "paradigms": []
+ },
+ "game maker language": {
+  "name": "Game Maker Language",
+  "paradigms": [
+   "imperative programming"
+  ]
+ },
+ "genero 4gl": {
+  "name": "genero 4gl",
+  "paradigms": []
+ },
+ "genie": {
+  "name": "Genie",
+  "paradigms": [
+   "structured programming",
+   "imperative programming",
+   "object-oriented programming"
+  ]
+ },
+ "genshi": {
+  "name": "genshi",
+  "paradigms": []
+ },
+ "gentoo ebuild": {
+  "name": "gentoo ebuild",
+  "paradigms": []
+ },
+ "gentoo eclass": {
+  "name": "gentoo eclass",
+  "paradigms": []
+ },
+ "gherkin": {
+  "name": "gherkin",
+  "paradigms": []
+ },
+ "gleam": {
+  "name": "Gleam",
+  "paradigms": [
+   "functional programming",
+   "multi-paradigm programming",
+   "concurrent computing"
+  ]
+ },
+ "glimmer js": {
+  "name": "glimmer js",
+  "paradigms": []
+ },
+ "glimmer ts": {
+  "name": "glimmer ts",
+  "paradigms": []
+ },
+ "glyph": {
+  "name": "glyph",
+  "paradigms": []
+ },
+ "gno": {
+  "name": "gno",
+  "paradigms": []
+ },
+ "gnuplot": {
+  "name": "gnuplot",
+  "paradigms": []
+ },
+ "go": {
+  "name": "Go",
+  "paradigms": [
+   "object-oriented programming",
+   "functional programming",
+   "structured programming",
+   "imperative programming",
+   "procedural programming",
+   "concurrent computing"
+  ]
+ },
+ "golo": {
+  "name": "Golo",
+  "paradigms": []
+ },
+ "goose": {
+  "name": "goose",
+  "paradigms": []
+ },
+ "gosu": {
+  "name": "Gosu",
+  "paradigms": [
+   "object-oriented programming"
+  ]
+ },
+ "grace": {
+  "name": "Grace",
+  "paradigms": []
+ },
+ "grammatical framework": {
+  "name": "Grammatical Framework",
+  "paradigms": []
+ },
+ "groovy": {
+  "name": "groovy",
+  "paradigms": []
+ },
+ "groovy server pages": {
+  "name": "groovy server pages",
+  "paradigms": []
+ },
+ "hcl": {
+  "name": "hcl",
+  "paradigms": []
+ },
+ "hip": {
+  "name": "hip",
+  "paradigms": []
+ },
+ "hlasm": {
+  "name": "hlasm",
+  "paradigms": []
+ },
+ "hlsl": {
+  "name": "High Level Shader Language",
+  "paradigms": []
+ },
+ "hack": {
+  "name": "Hack",
+  "paradigms": []
+ },
+ "harbour": {
+  "name": "Harbour",
+  "paradigms": [
+   "object-oriented programming",
+   "functional programming",
+   "imperative programming",
+   "procedural programming",
+   "reflective programming",
+   "multi-paradigm programming",
+   "declarative programming"
+  ]
+ },
+ "hare": {
+  "name": "Hare",
+  "paradigms": []
+ },
+ "haskell": {
+  "name": "Haskell",
+  "paradigms": [
+   "functional programming",
+   "non-strict programming",
+   "purely functional programming"
+  ]
+ },
+ "haxe": {
+  "name": "haxe",
+  "paradigms": []
+ },
+ "hiveql": {
+  "name": "hiveql",
+  "paradigms": []
+ },
+ "holyc": {
+  "name": "HolyC",
+  "paradigms": []
+ },
+ "hurl": {
+  "name": "hurl",
+  "paradigms": []
+ },
+ "hy": {
+  "name": "Hy",
+  "paradigms": [
+   "object-oriented programming",
+   "metaprogramming",
+   "imperative programming",
+   "generic programming",
+   "procedural programming"
+  ]
+ },
+ "hyphy": {
+  "name": "hyphy",
+  "paradigms": []
+ },
+ "idl": {
+  "name": "Interactive Data Language",
+  "paradigms": [
+   "array programming"
+  ]
+ },
+ "igor pro": {
+  "name": "igor pro",
+  "paradigms": []
+ },
+ "il assembly": {
+  "name": "il assembly",
+  "paradigms": []
+ },
+ "ispc": {
+  "name": "ispc",
+  "paradigms": []
+ },
+ "idris": {
+  "name": "Idris",
+  "paradigms": [
+   "functional programming",
+   "purely functional programming",
+   "total functional programming"
+  ]
+ },
+ "imhex pattern language": {
+  "name": "imhex pattern language",
+  "paradigms": []
+ },
+ "imagej macro": {
+  "name": "imagej macro",
+  "paradigms": []
+ },
+ "imba": {
+  "name": "Imba",
+  "paradigms": []
+ },
+ "inform 7": {
+  "name": "inform 7",
+  "paradigms": []
+ },
+ "ink": {
+  "name": "Ink",
+  "paradigms": []
+ },
+ "inno setup": {
+  "name": "inno setup",
+  "paradigms": []
+ },
+ "io": {
+  "name": "Io",
+  "paradigms": [
+   "prototype-based programming",
+   "object-oriented programming"
+  ]
+ },
+ "ioke": {
+  "name": "Ioke",
+  "paradigms": [
+   "prototype-based programming"
+  ]
+ },
+ "isabelle": {
+  "name": "isabelle",
+  "paradigms": []
+ },
+ "isabelle root": {
+  "name": "isabelle root",
+  "paradigms": []
+ },
+ "j": {
+  "name": "J",
+  "paradigms": [
+   "object-oriented programming",
+   "functional programming",
+   "tacit programming",
+   "function-level programming",
+   "multi-paradigm programming",
+   "array programming"
+  ]
+ },
+ "jass": {
+  "name": "JASS",
+  "paradigms": []
+ },
+ "jcl": {
+  "name": "Job Control Language",
+  "paradigms": []
+ },
+ "jflex": {
+  "name": "jflex",
+  "paradigms": []
+ },
+ "jsoniq": {
+  "name": "JSONiq",
+  "paradigms": [
+   "declarative programming"
+  ]
+ },
+ "jac": {
+  "name": "jac",
+  "paradigms": []
+ },
+ "jai": {
+  "name": "Jai",
+  "paradigms": [
+   "procedural programming"
+  ]
+ },
+ "janet": {
+  "name": "Janet",
+  "paradigms": []
+ },
+ "jasmin": {
+  "name": "Jasmin",
+  "paradigms": [
+   "object-oriented programming"
+  ]
+ },
+ "java": {
+  "name": "Java",
+  "paradigms": [
+   "concurrent object-oriented programming",
+   "functional programming",
+   "object-oriented programming",
+   "structured programming",
+   "generic programming",
+   "imperative programming",
+   "reflective programming",
+   "component-based software engineering",
+   "class-based programming"
+  ]
+ },
+ "java server pages": {
+  "name": "java server pages",
+  "paradigms": []
+ },
+ "java template engine": {
+  "name": "java template engine",
+  "paradigms": []
+ },
+ "javascript": {
+  "name": "JavaScript",
+  "paradigms": [
+   "functional programming",
+   "aspect-oriented programming",
+   "prototype-based programming",
+   "imperative programming",
+   "generic programming",
+   "event-driven programming"
+  ]
+ },
+ "javascript+erb": {
+  "name": "javascript+erb",
+  "paradigms": []
+ },
+ "jetbrains mps": {
+  "name": "jetbrains mps",
+  "paradigms": []
+ },
+ "jison": {
+  "name": "jison",
+  "paradigms": []
+ },
+ "jison lex": {
+  "name": "jison lex",
+  "paradigms": []
+ },
+ "jolie": {
+  "name": "Jolie",
+  "paradigms": []
+ },
+ "jsonnet": {
+  "name": "jsonnet",
+  "paradigms": []
+ },
+ "julia": {
+  "name": "Julia",
+  "paradigms": [
+   "multiple dispatch",
+   "object-oriented programming",
+   "functional programming",
+   "metaprogramming",
+   "imperative programming",
+   "procedural programming",
+   "parallel computing",
+   "multi-paradigm programming",
+   "array programming"
+  ]
+ },
+ "julia repl": {
+  "name": "julia repl",
+  "paradigms": []
+ },
+ "just": {
+  "name": "just",
+  "paradigms": []
+ },
+ "kcl": {
+  "name": "kcl",
+  "paradigms": []
+ },
+ "kframework": {
+  "name": "kframework",
+  "paradigms": []
+ },
+ "krl": {
+  "name": "KRL",
+  "paradigms": [
+   "declarative programming",
+   "logic programming"
+  ]
+ },
+ "kaitai struct": {
+  "name": "kaitai struct",
+  "paradigms": []
+ },
+ "kakounescript": {
+  "name": "kakounescript",
+  "paradigms": []
+ },
+ "kerml": {
+  "name": "kerml",
+  "paradigms": []
+ },
+ "kerboscript": {
+  "name": "kerboscript",
+  "paradigms": []
+ },
+ "kolmafia ash": {
+  "name": "kolmafia ash",
+  "paradigms": []
+ },
+ "koka": {
+  "name": "koka",
+  "paradigms": []
+ },
+ "kotlin": {
+  "name": "Kotlin",
+  "paradigms": [
+   "object-oriented programming",
+   "functional programming",
+   "structured programming",
+   "generic programming",
+   "imperative programming",
+   "concurrent computing",
+   "reflective programming",
+   "declarative programming"
+  ]
+ },
+ "lfe": {
+  "name": "LFE",
+  "paradigms": [
+   "functional programming"
+  ]
+ },
+ "llvm": {
+  "name": "llvm",
+  "paradigms": []
+ },
+ "llvm tablegen": {
+  "name": "llvm tablegen",
+  "paradigms": []
+ },
+ "lolcode": {
+  "name": "LOLCODE",
+  "paradigms": [
+   "structured programming",
+   "imperative programming",
+   "procedural programming"
+  ]
+ },
+ "lsl": {
+  "name": "Linden Scripting Language",
+  "paradigms": []
+ },
+ "labview": {
+  "name": "labview",
+  "paradigms": []
+ },
+ "lambdapi": {
+  "name": "lambdapi",
+  "paradigms": []
+ },
+ "langium": {
+  "name": "langium",
+  "paradigms": []
+ },
+ "lasso": {
+  "name": "Lasso",
+  "paradigms": [
+   "structured programming",
+   "procedural programming",
+   "concurrent computing",
+   "object-oriented programming"
+  ]
+ },
+ "lean": {
+  "name": "Lean",
+  "paradigms": [
+   "functional programming"
+  ]
+ },
+ "lean 4": {
+  "name": "lean 4",
+  "paradigms": []
+ },
+ "leo": {
+  "name": "leo",
+  "paradigms": []
+ },
+ "lex": {
+  "name": "lex",
+  "paradigms": []
+ },
+ "ligolang": {
+  "name": "ligolang",
+  "paradigms": []
+ },
+ "lilypond": {
+  "name": "lilypond",
+  "paradigms": []
+ },
+ "limbo": {
+  "name": "Limbo",
+  "paradigms": [
+   "modular programming",
+   "concurrent computing"
+  ]
+ },
+ "linear programming": {
+  "name": "linear programming",
+  "paradigms": []
+ },
+ "linker script": {
+  "name": "linker script",
+  "paradigms": []
+ },
+ "liquidsoap": {
+  "name": "liquidsoap",
+  "paradigms": []
+ },
+ "literate agda": {
+  "name": "literate agda",
+  "paradigms": []
+ },
+ "literate coffeescript": {
+  "name": "literate coffeescript",
+  "paradigms": []
+ },
+ "literate haskell": {
+  "name": "literate haskell",
+  "paradigms": []
+ },
+ "livecode script": {
+  "name": "livecode script",
+  "paradigms": []
+ },
+ "livescript": {
+  "name": "LiveScript",
+  "paradigms": [
+   "functional programming",
+   "object-oriented programming"
+  ]
+ },
+ "lobster": {
+  "name": "lobster",
+  "paradigms": []
+ },
+ "logos": {
+  "name": "logos",
+  "paradigms": []
+ },
+ "logtalk": {
+  "name": "Logtalk",
+  "paradigms": [
+   "prototype-based programming",
+   "logic programming",
+   "object-oriented programming"
+  ]
+ },
+ "lookml": {
+  "name": "lookml",
+  "paradigms": []
+ },
+ "loomscript": {
+  "name": "loomscript",
+  "paradigms": []
+ },
+ "lua": {
+  "name": "Lua",
+  "paradigms": [
+   "object-oriented programming",
+   "functional programming",
+   "prototype-based programming",
+   "imperative programming",
+   "procedural programming",
+   "multi-paradigm programming"
+  ]
+ },
+ "luau": {
+  "name": "Luau",
+  "paradigms": []
+ },
+ "lumerical script": {
+  "name": "lumerical script",
+  "paradigms": []
+ },
+ "m": {
+  "name": "M",
+  "paradigms": []
+ },
+ "m4": {
+  "name": "m4",
+  "paradigms": []
+ },
+ "m4sugar": {
+  "name": "m4sugar",
+  "paradigms": []
+ },
+ "matlab": {
+  "name": "MATLAB",
+  "paradigms": []
+ },
+ "maxscript": {
+  "name": "Maxscript",
+  "paradigms": []
+ },
+ "metafont": {
+  "name": "Metafont",
+  "paradigms": [
+   "declarative programming"
+  ]
+ },
+ "mlir": {
+  "name": "mlir",
+  "paradigms": []
+ },
+ "mql4": {
+  "name": "mql4",
+  "paradigms": []
+ },
+ "mql5": {
+  "name": "mql5",
+  "paradigms": []
+ },
+ "muf": {
+  "name": "MUF",
+  "paradigms": []
+ },
+ "macaulay2": {
+  "name": "macaulay2",
+  "paradigms": []
+ },
+ "makefile": {
+  "name": "makefile",
+  "paradigms": []
+ },
+ "mako": {
+  "name": "mako",
+  "paradigms": []
+ },
+ "maple": {
+  "name": "Maple",
+  "paradigms": [
+   "functional programming",
+   "procedural programming",
+   "object-oriented programming"
+  ]
+ },
+ "mathematical programming system": {
+  "name": "mathematical programming system",
+  "paradigms": []
+ },
+ "max": {
+  "name": "max",
+  "paradigms": []
+ },
+ "metta": {
+  "name": "metta",
+  "paradigms": []
+ },
+ "mercury": {
+  "name": "Mercury",
+  "paradigms": []
+ },
+ "meson": {
+  "name": "meson",
+  "paradigms": []
+ },
+ "metapost": {
+  "name": "MetaPost",
+  "paradigms": [
+   "imperative programming",
+   "declarative programming"
+  ]
+ },
+ "metal": {
+  "name": "metal",
+  "paradigms": []
+ },
+ "minid": {
+  "name": "minid",
+  "paradigms": []
+ },
+ "miniscript": {
+  "name": "miniscript",
+  "paradigms": []
+ },
+ "minizinc": {
+  "name": "MiniZinc",
+  "paradigms": [
+   "constraint programming"
+  ]
+ },
+ "mint": {
+  "name": "mint",
+  "paradigms": []
+ },
+ "mirah": {
+  "name": "Mirah",
+  "paradigms": [
+   "imperative programming",
+   "object-oriented programming"
+  ]
+ },
+ "modelica": {
+  "name": "Modelica",
+  "paradigms": [
+   "declarative programming",
+   "object-oriented programming"
+  ]
+ },
+ "modula-2": {
+  "name": "Modula-2",
+  "paradigms": [
+   "structured programming",
+   "modular programming",
+   "imperative programming",
+   "concurrent computing"
+  ]
+ },
+ "modula-3": {
+  "name": "Modula-3",
+  "paradigms": [
+   "imperative programming",
+   "object-oriented programming"
+  ]
+ },
+ "module management system": {
+  "name": "module management system",
+  "paradigms": []
+ },
+ "mojo": {
+  "name": "Mojo",
+  "paradigms": [
+   "functional programming",
+   "imperative programming",
+   "generic programming"
+  ]
+ },
+ "monkey": {
+  "name": "monkey",
+  "paradigms": []
+ },
+ "monkey c": {
+  "name": "monkey c",
+  "paradigms": []
+ },
+ "moocode": {
+  "name": "moocode",
+  "paradigms": []
+ },
+ "moonbit": {
+  "name": "moonbit",
+  "paradigms": []
+ },
+ "moonscript": {
+  "name": "MoonScript",
+  "paradigms": []
+ },
+ "motoko": {
+  "name": "Motoko",
+  "paradigms": []
+ },
+ "motorola 68k assembly": {
+  "name": "motorola 68k assembly",
+  "paradigms": []
+ },
+ "move": {
+  "name": "Move",
+  "paradigms": []
+ },
+ "myghty": {
+  "name": "myghty",
+  "paradigms": []
+ },
+ "nasl": {
+  "name": "Nessus Attack Scripting Language",
+  "paradigms": []
+ },
+ "ncl": {
+  "name": "NCL",
+  "paradigms": []
+ },
+ "nmodl": {
+  "name": "nmodl",
+  "paradigms": []
+ },
+ "nsis": {
+  "name": "nsis",
+  "paradigms": []
+ },
+ "nwscript": {
+  "name": "NWScript",
+  "paradigms": []
+ },
+ "nasal": {
+  "name": "Nasal",
+  "paradigms": []
+ },
+ "nearley": {
+  "name": "nearley",
+  "paradigms": []
+ },
+ "nemerle": {
+  "name": "Nemerle",
+  "paradigms": [
+   "object-oriented programming",
+   "functional programming",
+   "metaprogramming",
+   "imperative programming",
+   "procedural programming",
+   "multi-paradigm programming"
+  ]
+ },
+ "netlinx": {
+  "name": "netlinx",
+  "paradigms": []
+ },
+ "netlinx+erb": {
+  "name": "netlinx+erb",
+  "paradigms": []
+ },
+ "netlogo": {
+  "name": "NetLogo",
+  "paradigms": [
+   "agent-oriented programming",
+   "procedural programming"
+  ]
+ },
+ "newlisp": {
+  "name": "newLISP",
+  "paradigms": [
+   "functional programming",
+   "prototype-based programming",
+   "object-oriented programming"
+  ]
+ },
+ "nextflow": {
+  "name": "nextflow",
+  "paradigms": []
+ },
+ "nickel": {
+  "name": "nickel",
+  "paradigms": []
+ },
+ "nim": {
+  "name": "Nim",
+  "paradigms": [
+   "object-oriented programming",
+   "functional programming",
+   "metaprogramming",
+   "imperative programming",
+   "procedural programming",
+   "macro metaprogramming",
+   "concurrent computing"
+  ]
+ },
+ "nit": {
+  "name": "nit",
+  "paradigms": []
+ },
+ "nix": {
+  "name": "Nix",
+  "paradigms": [
+   "functional programming",
+   "declarative programming",
+   "purely functional programming"
+  ]
+ },
+ "noir": {
+  "name": "noir",
+  "paradigms": []
+ },
+ "nu": {
+  "name": "Nu",
+  "paradigms": [
+   "object-oriented programming",
+   "functional programming",
+   "structured programming",
+   "imperative programming",
+   "procedural programming"
+  ]
+ },
+ "numpy": {
+  "name": "numpy",
+  "paradigms": []
+ },
+ "nushell": {
+  "name": "Nushell",
+  "paradigms": []
+ },
+ "ocaml": {
+  "name": "OCaml",
+  "paradigms": [
+   "functional programming",
+   "modular programming",
+   "imperative programming",
+   "object-oriented programming"
+  ]
+ },
+ "omnet++ msg": {
+  "name": "omnet++ msg",
+  "paradigms": []
+ },
+ "omnet++ ned": {
+  "name": "omnet++ ned",
+  "paradigms": []
+ },
+ "oberon": {
+  "name": "Oberon",
+  "paradigms": [
+   "object-oriented programming",
+   "structured programming",
+   "modular programming",
+   "imperative programming",
+   "procedural programming"
+  ]
+ },
+ "objectscript": {
+  "name": "objectscript",
+  "paradigms": []
+ },
+ "objective-c": {
+  "name": "Objective-C",
+  "paradigms": [
+   "reflective programming",
+   "multi-paradigm programming",
+   "class-based programming",
+   "object-oriented programming"
+  ]
+ },
+ "objective-c++": {
+  "name": "objective-c++",
+  "paradigms": []
+ },
+ "objective-j": {
+  "name": "Objective-J",
+  "paradigms": [
+   "functional programming",
+   "imperative programming",
+   "reflective programming",
+   "object-oriented programming"
+  ]
+ },
+ "odin": {
+  "name": "Odin",
+  "paradigms": []
+ },
+ "omgrofl": {
+  "name": "omgrofl",
+  "paradigms": []
+ },
+ "opa": {
+  "name": "Opa",
+  "paradigms": [
+   "functional programming",
+   "multi-paradigm programming",
+   "imperative programming"
+  ]
+ },
+ "opal": {
+  "name": "Opal",
+  "paradigms": [
+   "functional programming"
+  ]
+ },
+ "open policy agent": {
+  "name": "open policy agent",
+  "paradigms": []
+ },
+ "opencl": {
+  "name": "OpenCL",
+  "paradigms": [
+   "structured programming",
+   "imperative programming",
+   "generic programming",
+   "object-oriented programming"
+  ]
+ },
+ "openedge abl": {
+  "name": "openedge abl",
+  "paradigms": []
+ },
+ "openqasm": {
+  "name": "OpenQASM",
+  "paradigms": []
+ },
+ "openrc runscript": {
+  "name": "openrc runscript",
+  "paradigms": []
+ },
+ "openscad": {
+  "name": "openscad",
+  "paradigms": []
+ },
+ "overpy": {
+  "name": "overpy",
+  "paradigms": []
+ },
+ "overpassql": {
+  "name": "overpassql",
+  "paradigms": []
+ },
+ "ox": {
+  "name": "Ox",
+  "paradigms": []
+ },
+ "oxygene": {
+  "name": "Oxygene",
+  "paradigms": [
+   "parallel computing",
+   "object-oriented programming"
+  ]
+ },
+ "oz": {
+  "name": "Oz",
+  "paradigms": [
+   "object-oriented programming",
+   "functional programming",
+   "constraint programming",
+   "prototype-based programming",
+   "imperative programming",
+   "concurrent computing",
+   "multi-paradigm programming"
+  ]
+ },
+ "p4": {
+  "name": "P4",
+  "paradigms": [
+   "imperative programming"
+  ]
+ },
+ "pddl": {
+  "name": "pddl",
+  "paradigms": []
+ },
+ "peg.js": {
+  "name": "peg.js",
+  "paradigms": []
+ },
+ "php": {
+  "name": "PHP",
+  "paradigms": [
+   "object-oriented programming",
+   "functional programming",
+   "imperative programming",
+   "procedural programming",
+   "reflective programming"
+  ]
+ },
+ "pl/i": {
+  "name": "PL/I",
+  "paradigms": [
+   "structured programming",
+   "imperative programming",
+   "procedural programming",
+   "concurrent computing"
+  ]
+ },
+ "plsql": {
+  "name": "plsql",
+  "paradigms": []
+ },
+ "plpgsql": {
+  "name": "plpgsql",
+  "paradigms": []
+ },
+ "pov-ray sdl": {
+  "name": "pov-ray sdl",
+  "paradigms": []
+ },
+ "pact": {
+  "name": "PACT",
+  "paradigms": []
+ },
+ "pan": {
+  "name": "Pan",
+  "paradigms": [
+   "declarative programming"
+  ]
+ },
+ "papyrus": {
+  "name": "papyrus",
+  "paradigms": []
+ },
+ "parrot": {
+  "name": "parrot",
+  "paradigms": []
+ },
+ "parrot assembly": {
+  "name": "parrot assembly",
+  "paradigms": []
+ },
+ "parrot internal representation": {
+  "name": "parrot internal representation",
+  "paradigms": []
+ },
+ "pascal": {
+  "name": "Pascal",
+  "paradigms": [
+   "structured programming",
+   "imperative programming"
+  ]
+ },
+ "pawn": {
+  "name": "Pawn",
+  "paradigms": []
+ },
+ "pep8": {
+  "name": "pep8",
+  "paradigms": []
+ },
+ "perl": {
+  "name": "Perl",
+  "paradigms": [
+   "multi-paradigm programming"
+  ]
+ },
+ "picolisp": {
+  "name": "PicoLisp",
+  "paradigms": [
+   "object-oriented programming",
+   "functional programming",
+   "metaprogramming",
+   "procedural programming",
+   "reflective programming",
+   "declarative programming"
+  ]
+ },
+ "piglatin": {
+  "name": "piglatin",
+  "paradigms": []
+ },
+ "pike": {
+  "name": "Pike",
+  "paradigms": [
+   "functional programming",
+   "procedural programming",
+   "object-oriented programming"
+  ]
+ },
+ "pkl": {
+  "name": "Pkl",
+  "paradigms": []
+ },
+ "pogoscript": {
+  "name": "pogoscript",
+  "paradigms": []
+ },
+ "polar": {
+  "name": "polar",
+  "paradigms": []
+ },
+ "pony": {
+  "name": "Pony",
+  "paradigms": [
+   "object-oriented programming"
+  ]
+ },
+ "portugol": {
+  "name": "portugol",
+  "paradigms": []
+ },
+ "power query": {
+  "name": "power query",
+  "paradigms": []
+ },
+ "powerbuilder": {
+  "name": "powerbuilder",
+  "paradigms": []
+ },
+ "powershell": {
+  "name": "PowerShell",
+  "paradigms": [
+   "object-oriented programming",
+   "functional programming",
+   "imperative programming",
+   "procedural programming",
+   "reflective programming"
+  ]
+ },
+ "praat": {
+  "name": "praat",
+  "paradigms": []
+ },
+ "pro*c": {
+  "name": "Pro*C",
+  "paradigms": []
+ },
+ "processing": {
+  "name": "Processing",
+  "paradigms": [
+   "object-oriented programming"
+  ]
+ },
+ "procfile": {
+  "name": "procfile",
+  "paradigms": []
+ },
+ "prolog": {
+  "name": "Prolog",
+  "paradigms": [
+   "declarative programming",
+   "logic programming"
+  ]
+ },
+ "promela": {
+  "name": "promela",
+  "paradigms": []
+ },
+ "propeller spin": {
+  "name": "propeller spin",
+  "paradigms": []
+ },
+ "puppet": {
+  "name": "puppet",
+  "paradigms": []
+ },
+ "purebasic": {
+  "name": "PureBasic",
+  "paradigms": [
+   "structured programming"
+  ]
+ },
+ "purescript": {
+  "name": "PureScript",
+  "paradigms": [
+   "functional programming",
+   "purely functional programming"
+  ]
+ },
+ "pyret": {
+  "name": "pyret",
+  "paradigms": []
+ },
+ "python": {
+  "name": "Python",
+  "paradigms": [
+   "dynamic programming",
+   "object-oriented programming",
+   "functional programming",
+   "imperative programming",
+   "multi-paradigm programming"
+  ]
+ },
+ "python console": {
+  "name": "python console",
+  "paradigms": []
+ },
+ "q#": {
+  "name": "Q#",
+  "paradigms": [
+   "functional programming",
+   "imperative programming",
+   "quantum programming"
+  ]
+ },
+ "qml": {
+  "name": "QML",
+  "paradigms": [
+   "declarative programming",
+   "reactive programming"
+  ]
+ },
+ "qmake": {
+  "name": "qmake",
+  "paradigms": []
+ },
+ "qt script": {
+  "name": "qt script",
+  "paradigms": []
+ },
+ "quake": {
+  "name": "quake",
+  "paradigms": []
+ },
+ "quakec": {
+  "name": "QuakeC",
+  "paradigms": [
+   "structured programming",
+   "imperative programming",
+   "procedural programming"
+  ]
+ },
+ "quickbasic": {
+  "name": "QuickBASIC",
+  "paradigms": []
+ },
+ "quint": {
+  "name": "quint",
+  "paradigms": []
+ },
+ "r": {
+  "name": "R",
+  "paradigms": [
+   "object-oriented programming",
+   "functional programming",
+   "imperative programming",
+   "procedural programming",
+   "reflective programming",
+   "array programming"
+  ]
+ },
+ "rascript": {
+  "name": "rascript",
+  "paradigms": []
+ },
+ "realbasic": {
+  "name": "REALBasic",
+  "paradigms": []
+ },
+ "rexx": {
+  "name": "REXX",
+  "paradigms": [
+   "structured programming",
+   "procedural programming"
+  ]
+ },
+ "rpc": {
+  "name": "rpc",
+  "paradigms": []
+ },
+ "rpgle": {
+  "name": "rpgle",
+  "paradigms": []
+ },
+ "racket": {
+  "name": "Racket",
+  "paradigms": [
+   "object-oriented programming",
+   "functional programming",
+   "metaprogramming",
+   "modular programming",
+   "procedural programming",
+   "reflective programming",
+   "multi-paradigm programming",
+   "language-oriented programming"
+  ]
+ },
+ "ragel": {
+  "name": "ragel",
+  "paradigms": []
+ },
+ "raku": {
+  "name": "Raku",
+  "paradigms": [
+   "functional programming",
+   "imperative programming",
+   "object-oriented programming"
+  ]
+ },
+ "rascal": {
+  "name": "rascal",
+  "paradigms": []
+ },
+ "rescript": {
+  "name": "rescript",
+  "paradigms": []
+ },
+ "reason": {
+  "name": "reason",
+  "paradigms": []
+ },
+ "reasonligo": {
+  "name": "reasonligo",
+  "paradigms": []
+ },
+ "rebol": {
+  "name": "REBOL",
+  "paradigms": [
+   "functional programming",
+   "prototype-based programming",
+   "imperative programming",
+   "language-oriented programming"
+  ]
+ },
+ "red": {
+  "name": "red",
+  "paradigms": []
+ },
+ "redcode": {
+  "name": "Redcode",
+  "paradigms": []
+ },
+ "redscript": {
+  "name": "redscript",
+  "paradigms": []
+ },
+ "ren'py": {
+  "name": "Ren'Py",
+  "paradigms": []
+ },
+ "renderscript": {
+  "name": "renderscript",
+  "paradigms": []
+ },
+ "rez": {
+  "name": "rez",
+  "paradigms": []
+ },
+ "rhai": {
+  "name": "rhai",
+  "paradigms": []
+ },
+ "ring": {
+  "name": "Ring",
+  "paradigms": [
+   "object-oriented programming",
+   "functional programming",
+   "imperative programming",
+   "procedural programming",
+   "declarative programming"
+  ]
+ },
+ "robotframework": {
+  "name": "robotframework",
+  "paradigms": []
+ },
+ "roc": {
+  "name": "Roc",
+  "paradigms": [
+   "functional programming"
+  ]
+ },
+ "rocq prover": {
+  "name": "Rocq prover",
+  "paradigms": [
+   "purely functional programming"
+  ]
+ },
+ "rouge": {
+  "name": "rouge",
+  "paradigms": []
+ },
+ "routeros script": {
+  "name": "routeros script",
+  "paradigms": []
+ },
+ "ruby": {
+  "name": "Ruby",
+  "paradigms": [
+   "functional programming",
+   "imperative programming",
+   "reflective programming",
+   "object-oriented programming"
+  ]
+ },
+ "rust": {
+  "name": "Rust",
+  "paradigms": [
+   "object-oriented programming",
+   "functional programming",
+   "imperative programming",
+   "generic programming",
+   "procedural programming",
+   "concurrent computing"
+  ]
+ },
+ "sas": {
+  "name": "SAS Language",
+  "paradigms": [
+   "procedural programming",
+   "data-driven programming"
+  ]
+ },
+ "sip": {
+  "name": "sip",
+  "paradigms": []
+ },
+ "smt": {
+  "name": "smt",
+  "paradigms": []
+ },
+ "sqf": {
+  "name": "sqf",
+  "paradigms": []
+ },
+ "sqlpl": {
+  "name": "SQLPL",
+  "paradigms": []
+ },
+ "swig": {
+  "name": "swig",
+  "paradigms": []
+ },
+ "sage": {
+  "name": "Sage",
+  "paradigms": []
+ },
+ "sail": {
+  "name": "Stanford Artificial Intelligence Language",
+  "paradigms": []
+ },
+ "salt": {
+  "name": "salt",
+  "paradigms": []
+ },
+ "scala": {
+  "name": "Scala",
+  "paradigms": [
+   "functional programming",
+   "imperative programming",
+   "concurrent computing",
+   "object-oriented programming"
+  ]
+ },
+ "scenic": {
+  "name": "scenic",
+  "paradigms": []
+ },
+ "scheme": {
+  "name": "Scheme",
+  "paradigms": [
+   "functional programming",
+   "imperative programming",
+   "procedural programming",
+   "metaprogramming"
+  ]
+ },
+ "scilab": {
+  "name": "Scilab",
+  "paradigms": [
+   "array programming"
+  ]
+ },
+ "self": {
+  "name": "Self",
+  "paradigms": [
+   "prototype-based programming",
+   "object-oriented programming"
+  ]
+ },
+ "shaderlab": {
+  "name": "shaderlab",
+  "paradigms": []
+ },
+ "shell": {
+  "name": "shell",
+  "paradigms": []
+ },
+ "shellsession": {
+  "name": "shellsession",
+  "paradigms": []
+ },
+ "shen": {
+  "name": "Shen",
+  "paradigms": []
+ },
+ "sieve": {
+  "name": "Sieve",
+  "paradigms": []
+ },
+ "singularity": {
+  "name": "Singularity",
+  "paradigms": []
+ },
+ "skip": {
+  "name": "skip",
+  "paradigms": []
+ },
+ "skript": {
+  "name": "skript",
+  "paradigms": []
+ },
+ "slang": {
+  "name": "slang",
+  "paradigms": []
+ },
+ "slash": {
+  "name": "slash",
+  "paradigms": []
+ },
+ "slice": {
+  "name": "slice",
+  "paradigms": []
+ },
+ "smpl": {
+  "name": "smpl",
+  "paradigms": []
+ },
+ "smali": {
+  "name": "smali",
+  "paradigms": []
+ },
+ "smalltalk": {
+  "name": "Smalltalk",
+  "paradigms": [
+   "class-based programming",
+   "object-oriented programming"
+  ]
+ },
+ "smarty": {
+  "name": "smarty",
+  "paradigms": []
+ },
+ "smithy": {
+  "name": "smithy",
+  "paradigms": []
+ },
+ "snakemake": {
+  "name": "snakemake",
+  "paradigms": []
+ },
+ "solidity": {
+  "name": "Solidity",
+  "paradigms": []
+ },
+ "sourcepawn": {
+  "name": "sourcepawn",
+  "paradigms": []
+ },
+ "squirrel": {
+  "name": "squirrel",
+  "paradigms": []
+ },
+ "stan": {
+  "name": "Stan",
+  "paradigms": []
+ },
+ "standard ml": {
+  "name": "Standard ML",
+  "paradigms": [
+   "functional programming",
+   "modular programming",
+   "imperative programming",
+   "procedural programming"
+  ]
+ },
+ "starlark": {
+  "name": "Starlark",
+  "paradigms": [
+   "procedural programming"
+  ]
+ },
+ "stata": {
+  "name": "Stata",
+  "paradigms": []
+ },
+ "supercollider": {
+  "name": "SuperCollider",
+  "paradigms": [
+   "functional programming",
+   "object-oriented programming"
+  ]
+ },
+ "surrealql": {
+  "name": "surrealql",
+  "paradigms": []
+ },
+ "sway": {
+  "name": "sway",
+  "paradigms": []
+ },
+ "swift": {
+  "name": "Swift",
+  "paradigms": [
+   "object-oriented programming",
+   "functional programming",
+   "imperative programming",
+   "block-structured programming",
+   "multi-paradigm programming",
+   "declarative programming"
+  ]
+ },
+ "sysml": {
+  "name": "sysml",
+  "paradigms": []
+ },
+ "systemverilog": {
+  "name": "SystemVerilog",
+  "paradigms": [
+   "structured programming",
+   "object-oriented programming"
+  ]
+ },
+ "ti program": {
+  "name": "ti program",
+  "paradigms": []
+ },
+ "tl-verilog": {
+  "name": "tl-verilog",
+  "paradigms": []
+ },
+ "tla": {
+  "name": "tla",
+  "paradigms": []
+ },
+ "tsql": {
+  "name": "tsql",
+  "paradigms": []
+ },
+ "tsrx": {
+  "name": "tsrx",
+  "paradigms": []
+ },
+ "tsx": {
+  "name": "tsx",
+  "paradigms": []
+ },
+ "txl": {
+  "name": "TXL",
+  "paradigms": [
+   "functional programming"
+  ]
+ },
+ "tact": {
+  "name": "tact",
+  "paradigms": []
+ },
+ "talon": {
+  "name": "talon",
+  "paradigms": []
+ },
+ "tape": {
+  "name": "tape",
+  "paradigms": []
+ },
+ "tcl": {
+  "name": "Tcl",
+  "paradigms": [
+   "object-oriented programming",
+   "functional programming",
+   "imperative programming",
+   "procedural programming",
+   "event-driven programming",
+   "multi-paradigm programming"
+  ]
+ },
+ "tcsh": {
+  "name": "C shell",
+  "paradigms": []
+ },
+ "teal": {
+  "name": "teal",
+  "paradigms": []
+ },
+ "terra": {
+  "name": "terra",
+  "paradigms": []
+ },
+ "thrift": {
+  "name": "thrift",
+  "paradigms": []
+ },
+ "toit": {
+  "name": "Toit",
+  "paradigms": []
+ },
+ "tolk": {
+  "name": "tolk",
+  "paradigms": []
+ },
+ "turing": {
+  "name": "Turing",
+  "paradigms": [
+   "procedural programming",
+   "object-oriented programming"
+  ]
+ },
+ "typescript": {
+  "name": "TypeScript",
+  "paradigms": [
+   "object-oriented programming",
+   "functional programming",
+   "imperative programming",
+   "generic programming",
+   "event-driven programming"
+  ]
+ },
+ "typespec": {
+  "name": "typespec",
+  "paradigms": []
+ },
+ "typst": {
+  "name": "typst",
+  "paradigms": []
+ },
+ "uiua": {
+  "name": "uiua",
+  "paradigms": []
+ },
+ "unified parallel c": {
+  "name": "Unified Parallel C",
+  "paradigms": [
+   "parallel computing"
+  ]
+ },
+ "unix assembly": {
+  "name": "unix assembly",
+  "paradigms": []
+ },
+ "uno": {
+  "name": "uno",
+  "paradigms": []
+ },
+ "unrealscript": {
+  "name": "UnrealScript",
+  "paradigms": [
+   "generic programming",
+   "object-oriented programming"
+  ]
+ },
+ "untyped plutus core": {
+  "name": "untyped plutus core",
+  "paradigms": []
+ },
+ "urweb": {
+  "name": "urweb",
+  "paradigms": []
+ },
+ "v": {
+  "name": "V",
+  "paradigms": [
+   "functional programming",
+   "structured programming",
+   "imperative programming"
+  ]
+ },
+ "vba": {
+  "name": "vba",
+  "paradigms": []
+ },
+ "vbscript": {
+  "name": "Visual Basic Script",
+  "paradigms": []
+ },
+ "vcl": {
+  "name": "vcl",
+  "paradigms": []
+ },
+ "vhdl": {
+  "name": "vhdl",
+  "paradigms": []
+ },
+ "vala": {
+  "name": "Vala",
+  "paradigms": [
+   "structured programming",
+   "imperative programming",
+   "object-oriented programming"
+  ]
+ },
+ "verilog": {
+  "name": "verilog",
+  "paradigms": []
+ },
+ "verse": {
+  "name": "Verse",
+  "paradigms": []
+ },
+ "veryl": {
+  "name": "veryl",
+  "paradigms": []
+ },
+ "vim script": {
+  "name": "vim script",
+  "paradigms": []
+ },
+ "vim9 script": {
+  "name": "vim9 script",
+  "paradigms": []
+ },
+ "visual basic .net": {
+  "name": "Visual Basic .NET",
+  "paradigms": [
+   "object-oriented programming",
+   "functional programming",
+   "strict programming",
+   "structured programming",
+   "imperative programming",
+   "generic programming",
+   "event-driven programming",
+   "reflective programming",
+   "multi-paradigm programming",
+   "class-based programming"
+  ]
+ },
+ "visual basic 6.0": {
+  "name": "Visual Basic 6",
+  "paradigms": []
+ },
+ "volt": {
+  "name": "volt",
+  "paradigms": []
+ },
+ "vyper": {
+  "name": "vyper",
+  "paradigms": []
+ },
+ "wdl": {
+  "name": "wdl",
+  "paradigms": []
+ },
+ "wesl": {
+  "name": "wesl",
+  "paradigms": []
+ },
+ "wgsl": {
+  "name": "WebGPU Shading Language",
+  "paradigms": []
+ },
+ "webassembly": {
+  "name": "WebAssembly",
+  "paradigms": [
+   "stack-oriented programming",
+   "structured programming",
+   "imperative programming"
+  ]
+ },
+ "webidl": {
+  "name": "webidl",
+  "paradigms": []
+ },
+ "whiley": {
+  "name": "Whiley",
+  "paradigms": [
+   "functional programming",
+   "imperative programming"
+  ]
+ },
+ "witcher script": {
+  "name": "witcher script",
+  "paradigms": []
+ },
+ "wolfram language": {
+  "name": "Wolfram Language",
+  "paradigms": [
+   "object-oriented programming",
+   "functional programming",
+   "imperative programming",
+   "declarative programming",
+   "multi-paradigm programming",
+   "array programming"
+  ]
+ },
+ "wollok": {
+  "name": "wollok",
+  "paradigms": []
+ },
+ "wren": {
+  "name": "Wren",
+  "paradigms": [
+   "class-based programming"
+  ]
+ },
+ "x10": {
+  "name": "X10",
+  "paradigms": [
+   "array programming",
+   "concurrent computing",
+   "object-oriented programming"
+  ]
+ },
+ "xc": {
+  "name": "XC",
+  "paradigms": [
+   "concurrent computing"
+  ]
+ },
+ "xproc": {
+  "name": "XProc",
+  "paradigms": [
+   "declarative programming"
+  ]
+ },
+ "xquery": {
+  "name": "XQuery",
+  "paradigms": [
+   "functional programming",
+   "modular programming",
+   "declarative programming"
+  ]
+ },
+ "xs": {
+  "name": "xs",
+  "paradigms": []
+ },
+ "xslt": {
+  "name": "XSLT",
+  "paradigms": [
+   "declarative programming"
+  ]
+ },
+ "xmake": {
+  "name": "xmake",
+  "paradigms": []
+ },
+ "xojo": {
+  "name": "Xojo",
+  "paradigms": [
+   "object-oriented programming"
+  ]
+ },
+ "xonsh": {
+  "name": "xonsh",
+  "paradigms": []
+ },
+ "xtend": {
+  "name": "Xtend",
+  "paradigms": [
+   "functional programming",
+   "imperative programming",
+   "object-oriented programming"
+  ]
+ },
+ "yara": {
+  "name": "yara",
+  "paradigms": []
+ },
+ "yacc": {
+  "name": "yacc",
+  "paradigms": []
+ },
+ "yul": {
+  "name": "yul",
+  "paradigms": []
+ },
+ "zap": {
+  "name": "zap",
+  "paradigms": []
+ },
+ "zil": {
+  "name": "ZIL",
+  "paradigms": []
+ },
+ "zeek": {
+  "name": "zeek",
+  "paradigms": []
+ },
+ "zenscript": {
+  "name": "zenscript",
+  "paradigms": []
+ },
+ "zephir": {
+  "name": "zephir",
+  "paradigms": []
+ },
+ "zig": {
+  "name": "Zig",
+  "paradigms": [
+   "functional programming",
+   "imperative programming",
+   "generic programming",
+   "procedural programming",
+   "concurrent computing"
+  ]
+ },
+ "zimpl": {
+  "name": "zimpl",
+  "paradigms": []
+ },
+ "ec": {
+  "name": "eC",
+  "paradigms": [
+   "object-oriented programming",
+   "imperative programming",
+   "generic programming",
+   "procedural programming",
+   "multi-paradigm programming"
+  ]
+ },
+ "fish": {
+  "name": "fish",
+  "paradigms": []
+ },
+ "hoon": {
+  "name": "hoon",
+  "paradigms": []
+ },
+ "jq": {
+  "name": "jq",
+  "paradigms": [
+   "functional programming",
+   "tacit programming"
+  ]
+ },
+ "lsfusion": {
+  "name": "lsfusion",
+  "paradigms": []
+ },
+ "mirc script": {
+  "name": "mirc script",
+  "paradigms": []
+ },
+ "mcfunction": {
+  "name": "mcfunction",
+  "paradigms": []
+ },
+ "mupad": {
+  "name": "mupad",
+  "paradigms": []
+ },
+ "nesc": {
+  "name": "nesC",
+  "paradigms": []
+ },
+ "ooc": {
+  "name": "Ooc",
+  "paradigms": []
+ },
+ "q": {
+  "name": "Q",
+  "paradigms": []
+ },
+ "sed": {
+  "name": "Sed",
+  "paradigms": [
+   "data-driven programming"
+  ]
+ },
+ "ucode": {
+  "name": "ucode",
+  "paradigms": []
+ },
+ "wisp": {
+  "name": "wisp",
+  "paradigms": []
+ },
+ "xbase": {
+  "name": "xbase",
+  "paradigms": []
+ }
+}
