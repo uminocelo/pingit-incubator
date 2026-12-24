@@ -47,4 +47,6 @@ npm install --no-save --no-package-lock playwright@1.65.1
 node page.browser.mjs
 ```
 
-`node scripts/languages.mjs ../pingit` copies the language table again after Pingit's catalog changes.
+- `node scripts/same.mjs ../pingit` compares the drawings and languages with Pingit's.
+- `node scripts/check-site.mjs <address>` checks a running site, with GitHub's example account.
+- `node scripts/languages.mjs ../pingit` copies the language table again after Pingit's catalog changes.
